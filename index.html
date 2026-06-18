@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TCG Responsibility Hub</title>
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <header class="hero">
+      <div class="brandbar">
+        <div class="logoMark">TCG</div>
+        <div>
+          <h1>Responsibility Hub</h1>
+          <p>Roles • Responsibilities • Cross-training coverage</p>
+        </div>
+      </div>
+      <div class="statusPills">
+        <span id="totalCount">0 Responsibilities</span>
+        <span id="staffCount">0 Staff</span>
+        <span id="unassignedCount">0 Unassigned</span>
+      </div>
+    </header>
+
+    <main id="app"></main>
+
+    <nav class="bottomNav">
+      <button data-route="home">Home</button>
+      <button data-route="team">Team</button>
+      <button data-route="quick">Quick Update</button>
+      <button data-route="add">Add</button>
+    </nav>
+  </div>
+
+  <template id="card-template">
+    <article class="roleCard">
+      <div class="cardTop">
+        <span class="chip"></span>
+        <button class="ghost small">View / Update</button>
+      </div>
+      <h3></h3>
+      <p class="muted"></p>
+      <div class="assignmentGrid">
+        <div><span>First</span><strong class="first"></strong></div>
+        <div><span>Second</span><strong class="second"></strong></div>
+        <div><span>Third</span><strong class="third"></strong></div>
+      </div>
+    </article>
+  </template>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

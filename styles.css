@@ -1,0 +1,180 @@
+:root{
+  --bg:#0d0f12;
+  --panel:#15191f;
+  --panel2:#1d232b;
+  --line:#2c3440;
+  --text:#f6f7fb;
+  --muted:#a9b2bf;
+  --orange:#ff7a18;
+  --amber:#ffb347;
+  --blue:#35b3ff;
+  --green:#39d98a;
+  --danger:#ff5c5c;
+  --shadow:0 16px 40px rgba(0,0,0,.38);
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+  background:
+    radial-gradient(circle at top left, rgba(255,122,24,.24), transparent 34rem),
+    radial-gradient(circle at top right, rgba(53,179,255,.16), transparent 28rem),
+    linear-gradient(135deg, #08090b, #121820 55%, #08090b);
+  color:var(--text);
+  min-height:100vh;
+}
+button,input,select,textarea{font:inherit}
+button{cursor:pointer}
+.app-shell{width:min(1200px,100%); margin:0 auto; padding:18px 16px 92px}
+.hero{
+  border:1px solid rgba(255,255,255,.08);
+  background:linear-gradient(135deg, rgba(21,25,31,.95), rgba(13,15,18,.9));
+  border-radius:26px;
+  padding:20px;
+  box-shadow:var(--shadow);
+  position:sticky; top:10px; z-index:10;
+  backdrop-filter: blur(14px);
+}
+.brandbar{display:flex; gap:16px; align-items:center}
+.logoMark{
+  display:grid; place-items:center;
+  width:78px; height:58px;
+  border-radius:18px;
+  color:#111;
+  font-weight:950;
+  font-size:25px;
+  letter-spacing:-1px;
+  background:linear-gradient(135deg, var(--orange), var(--amber));
+  box-shadow:0 0 24px rgba(255,122,24,.42);
+}
+h1{margin:0; font-size:clamp(28px, 5vw, 52px); line-height:.95; letter-spacing:-2px; text-transform:uppercase}
+.hero p{margin:7px 0 0; color:var(--muted)}
+.statusPills{display:flex; flex-wrap:wrap; gap:9px; margin-top:16px}
+.statusPills span,.chip{
+  display:inline-flex; align-items:center; gap:6px;
+  border:1px solid var(--line);
+  background:rgba(255,255,255,.04);
+  color:var(--muted);
+  border-radius:999px;
+  padding:8px 11px;
+  font-size:13px;
+}
+.viewTitle{display:flex; justify-content:space-between; align-items:end; gap:16px; margin:28px 4px 14px}
+.viewTitle h2{font-size:clamp(24px,4vw,38px); margin:0; letter-spacing:-1px}
+.viewTitle p{margin:4px 0 0; color:var(--muted)}
+.dashboardGrid{display:grid; grid-template-columns:repeat(3,1fr); gap:14px}
+.bigButton{
+  border:1px solid rgba(255,122,24,.22);
+  background:linear-gradient(145deg, rgba(255,122,24,.18), rgba(255,255,255,.035));
+  color:var(--text);
+  border-radius:24px;
+  padding:24px;
+  min-height:150px;
+  text-align:left;
+  box-shadow:var(--shadow);
+  transition:.18s transform,.18s border,.18s background;
+}
+.bigButton:hover{transform:translateY(-2px); border-color:rgba(255,122,24,.65)}
+.bigButton strong{display:block; font-size:30px; text-transform:uppercase; letter-spacing:-.5px}
+.bigButton span{display:block; margin-top:10px; color:var(--muted)}
+.bigButton.blue{border-color:rgba(53,179,255,.3); background:linear-gradient(145deg, rgba(53,179,255,.14), rgba(255,255,255,.035))}
+.bigButton.green{border-color:rgba(57,217,138,.3); background:linear-gradient(145deg, rgba(57,217,138,.12), rgba(255,255,255,.035))}
+.utilityGrid{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-top:14px}
+.utility{
+  border:1px solid var(--line);
+  background:rgba(21,25,31,.86);
+  color:var(--text);
+  border-radius:20px;
+  padding:18px;
+  text-align:left;
+}
+.searchHero{margin-top:16px; background:rgba(21,25,31,.82); border:1px solid var(--line); border-radius:24px; padding:18px}
+.searchHero label{display:block; color:var(--muted); margin-bottom:8px; text-transform:uppercase; font-size:12px; letter-spacing:.12em}
+.input{
+  width:100%; color:var(--text); background:#090b0e; border:1px solid var(--line);
+  border-radius:16px; padding:15px 16px; outline:none;
+}
+.input:focus{border-color:var(--orange); box-shadow:0 0 0 3px rgba(255,122,24,.13)}
+.categoryGrid{display:grid; grid-template-columns:repeat(5,1fr); gap:12px}
+.categoryBtn{
+  min-height:116px; border-radius:22px; border:1px solid var(--line);
+  background:linear-gradient(145deg, var(--panel), rgba(255,122,24,.07));
+  color:var(--text); padding:16px; text-align:left;
+}
+.categoryBtn strong{display:block; font-size:24px}
+.categoryBtn span{color:var(--muted)}
+.toolbar{display:grid; grid-template-columns:2fr 1fr 1fr; gap:10px; margin:14px 0}
+.cards{display:grid; grid-template-columns:repeat(2, minmax(0,1fr)); gap:12px}
+.roleCard{
+  background:linear-gradient(145deg, rgba(29,35,43,.96), rgba(16,19,24,.96));
+  border:1px solid var(--line);
+  border-radius:22px;
+  padding:17px;
+  box-shadow:0 10px 26px rgba(0,0,0,.24);
+}
+.cardTop{display:flex; justify-content:space-between; gap:10px; align-items:center}
+.roleCard h3{font-size:18px; margin:14px 0 8px}
+.muted{color:var(--muted)}
+.assignmentGrid{display:grid; grid-template-columns:repeat(3,1fr); gap:8px; margin-top:14px}
+.assignmentGrid div{
+  background:rgba(255,255,255,.035); border:1px solid rgba(255,255,255,.06);
+  border-radius:15px; padding:10px; min-width:0;
+}
+.assignmentGrid span{display:block; color:var(--muted); font-size:11px; text-transform:uppercase; letter-spacing:.08em}
+.assignmentGrid strong{display:block; margin-top:4px; overflow:hidden; text-overflow:ellipsis; white-space:nowrap}
+.panel{
+  background:rgba(21,25,31,.9);
+  border:1px solid var(--line);
+  border-radius:24px;
+  padding:18px;
+  box-shadow:var(--shadow);
+}
+.formGrid{display:grid; grid-template-columns:repeat(2,1fr); gap:12px}
+.formGrid label{display:grid; gap:7px; color:var(--muted); font-size:13px}
+.formGrid .wide{grid-column:1/-1}
+.actions{display:flex; gap:10px; flex-wrap:wrap; margin-top:16px}
+.primary,.ghost,.danger{
+  border:0; border-radius:16px; padding:13px 16px; color:var(--text); font-weight:800;
+}
+.primary{background:linear-gradient(135deg,var(--orange),var(--amber)); color:#111}
+.ghost{background:rgba(255,255,255,.06); border:1px solid var(--line)}
+.danger{background:rgba(255,92,92,.18); border:1px solid rgba(255,92,92,.35)}
+.small{padding:8px 10px; font-size:12px}
+.teamGrid{display:grid; grid-template-columns:repeat(4,1fr); gap:12px}
+.person{
+  border:1px solid var(--line); border-radius:22px; padding:18px;
+  background:linear-gradient(145deg, rgba(29,35,43,.95), rgba(255,122,24,.07));
+  text-align:left; color:var(--text)
+}
+.person strong{font-size:22px; display:block}
+.person span{color:var(--muted)}
+.columns3{display:grid; grid-template-columns:repeat(3,1fr); gap:12px}
+.listBlock h3{margin-top:0}
+.taskLine{
+  padding:10px 0; border-bottom:1px solid rgba(255,255,255,.08);
+}
+.taskLine small{display:block; color:var(--muted); margin-top:3px}
+.heatRow{display:grid; grid-template-columns:110px 1fr 44px; gap:10px; align-items:center; margin:10px 0}
+.bar{height:14px; border-radius:99px; background:linear-gradient(90deg,var(--orange),var(--amber)); box-shadow:0 0 18px rgba(255,122,24,.3)}
+.bottomNav{
+  position:fixed; bottom:12px; left:50%; transform:translateX(-50%);
+  width:min(720px, calc(100% - 24px));
+  display:grid; grid-template-columns:repeat(4,1fr); gap:8px;
+  background:rgba(9,11,14,.84); border:1px solid var(--line); border-radius:22px;
+  padding:8px; backdrop-filter: blur(16px); z-index:20;
+}
+.bottomNav button{
+  background:transparent; color:var(--muted); border:0; border-radius:16px; padding:12px 6px; font-weight:800;
+}
+.bottomNav button.active,.bottomNav button:hover{background:rgba(255,122,24,.16); color:var(--text)}
+.empty{padding:24px; text-align:center; color:var(--muted)}
+@media (max-width:850px){
+  .dashboardGrid,.utilityGrid,.categoryGrid,.cards,.teamGrid,.columns3,.formGrid{grid-template-columns:1fr}
+  .toolbar{grid-template-columns:1fr}
+  .hero{position:relative; top:0}
+  .assignmentGrid{grid-template-columns:1fr}
+  .app-shell{padding:12px 10px 92px}
+  .bigButton{min-height:120px}
+  .brandbar{align-items:flex-start}
+  .logoMark{width:66px;height:50px}
+}
